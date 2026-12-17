@@ -384,10 +384,11 @@ export default function App() {
   }, []);
 
   const scrollToMap = () => {
-    if (!user) {
-      setShowAuth(true);
-      return;
-    }
+    // Login requirement turned off for now; restore to gate the map behind sign-in.
+    // if (!user) {
+    //   setShowAuth(true);
+    //   return;
+    // }
     mapRef.current?.scrollIntoView({ behavior: 'smooth' });
   };
 
@@ -615,7 +616,7 @@ export default function App() {
           )}
         </div>
 
-        {/* Auth gate overlay — map visible behind at ~35% opacity */}
+        {/* Auth gate overlay turned off for now (login requirement removed); restore to gate the map.
         {!user && user !== undefined && (
           <div style={{
             position: 'absolute', inset: 0, zIndex: 10,
@@ -646,6 +647,7 @@ export default function App() {
             </button>
           </div>
         )}
+        */}
       </section>
 
       {/* ── Fixed Footer Bar ── */}
