@@ -5,8 +5,9 @@
 export const SITE_URL = 'https://www.daocuments.com';
 const STATUS_LABELS = { legal: 'Legal', partial: 'Partial', restricted: 'Restricted', banned: 'Banned' };
 
-export const HOME_TITLE = 'Daocuments — Crypto Regulatory Tracker';
-export const HOME_DESCRIPTION = 'Track crypto regulations across 80+ countries. Legislation, news, and legal cases — all sourced.';
+// Keep in step with the <title> and description in index.html.
+export const HOME_TITLE = 'Daocuments — Global Crypto Regulation Tracker';
+export const HOME_DESCRIPTION = 'Track crypto regulation across 80+ countries: laws, regulators, court cases and news, each with its source and review date.';
 
 export function codeFromPath(pathname) {
   const match = pathname.match(/^\/country\/([a-z]{2})\/?$/i);

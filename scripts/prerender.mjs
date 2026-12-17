@@ -15,7 +15,33 @@ const escapeHtml = s => String(s)
 
 function setTag(html, pattern, replacement) {
   if (!pattern.test(html)) throw new Error(`prerender: index.html is missing ${pattern}`);
-  return html.replace(pattern, replacement);
+  // A function keeps "$" in country text (e.g. "$LIBRA") from being read as a
+  // replacement pattern.
+  return html.replace(pattern, () => replacement);
+}
+
+// schema.org WebPage for one country, with its review date and a breadcrumb.
+// "<" is escaped so the JSON can never close the script tag early.
+function structuredData(code, country, title, description, url) {
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: title,
+    description,
+    url,
+    inLanguage: 'en',
+    ...(country.asOf && { dateModified: country.asOf }),
+    about: { '@type': code === 'EU' ? 'Organization' : 'Country', name: country.name },
+    isPartOf: { '@type': 'WebSite', name: 'Daocuments', url: `${SITE_URL}/` },
+    breadcrumb: {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Daocuments', item: `${SITE_URL}/` },
+        { '@type': 'ListItem', position: 2, name: country.name, item: url },
+      ],
+    },
+  };
+  return JSON.stringify(data).replace(/</g, '\\u003c');
 }
 
 function render(code, country) {
@@ -31,6 +57,10 @@ function render(code, country) {
   html = setTag(html, /<meta name="twitter:title" content="[^"]*" \/>/, `<meta name="twitter:title" content="${t}" />`);
   html = setTag(html, /<meta name="twitter:description" content="[^"]*" \/>/, `<meta name="twitter:description" content="${d}" />`);
   html = setTag(html, /<link rel="canonical" href="[^"]*" \/>/, `<link rel="canonical" href="${url}" />`);
+  const modified = country.asOf ? `\n    <meta property="article:modified_time" content="${escapeHtml(country.asOf)}" />` : '';
+  html = setTag(html, /<meta property="og:type" content="[^"]*" \/>/, `<meta property="og:type" content="article" />${modified}`);
+  html = setTag(html, /<script type="application\/ld\+json" id="structured-data">[^<]*<\/script>/,
+    `<script type="application/ld+json" id="structured-data">${structuredData(code, country, title, description, url)}</script>`);
 
   const laws = (country.legislation ?? [])
     .map(l => `<li>${escapeHtml(l.title)}${l.year ? ` (${l.year})` : ''}</li>`).join('');
