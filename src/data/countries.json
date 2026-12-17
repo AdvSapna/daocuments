@@ -344,12 +344,6 @@
     "officialUrl": "https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/"
    },
    {
-    "title": "Infrastructure Investment and Jobs Act — Broker Reporting",
-    "year": 2021,
-    "note": "Expanded 'broker' definition for digital assets; implemented through Form 1099-DA (gross proceeds for 2025 sales; cost basis for covered transactions from 2026). DeFi broker rule repealed by Congress in Apr 2025",
-    "officialUrl": "https://www.gibsondunn.com/infrastructure-bills-new-reporting-requirements-may-have-sweeping-implications-for-cryptocurrency-ecosystem/"
-   },
-   {
     "title": "State Frameworks: Wyoming DAO Laws & NY BitLicense",
     "year": 2015,
     "note": "Wyoming pioneered blockchain legislation and DAO LLCs; NY BitLicense remains key state regime",
@@ -1077,12 +1071,6 @@
     "url": "https://cryptoslate.com/crypto-laws/china-pboc-virtual-currency-rwa-notice-no-42-2026/"
    },
    {
-    "title": "PBOC Notice on Preventing Bitcoin Risks",
-    "year": 2013,
-    "note": "Classified Bitcoin as \"virtual commodity\"; barred financial institutions from crypto services",
-    "officialUrl": "https://maint.loc.gov/law/help/cryptocurrency/china.php"
-   },
-   {
     "title": "ICO Ban — 7-Agency Announcement",
     "year": 2017,
     "note": "Declared all ICOs unauthorized illegal public financing; forced domestic exchanges to shut down",
@@ -1601,12 +1589,6 @@
     "year": 2026,
     "note": "From 1 Jun 2026, foreign trust-type stablecoins can circulate in Japan as electronic payment instruments, subject to FSA licensing, collateral and audit standards",
     "url": "https://finance.yahoo.com/markets/crypto/articles/japan-three-biggest-banks-unite-113613500.html"
-   },
-   {
-    "title": "Payment Services Act — Crypto Asset Provisions",
-    "year": 2017,
-    "note": "Established JFSA registration requirement for Crypto Asset Exchange Service Providers",
-    "officialUrl": "https://maint.loc.gov/law/help/cryptocurrency/japan.php"
    },
    {
     "title": "Financial Instruments and Exchange Act — Security Tokens",
@@ -3735,12 +3717,6 @@
     "officialUrl": "https://www.boi.org.il/en/economic-roles/supervision-and-regulation/proper_conduct/"
    },
    {
-    "title": "ISA Amendment — Crypto Trading via TASE Members",
-    "year": 2024,
-    "note": "Allows non-bank TASE members (brokerages, investment firms) to offer crypto trading and custody; initially limited to BTC and ETH",
-    "officialUrl": "https://practiceguides.chambers.com/practice-guides/blockchain-2025/israel/trends-and-developments"
-   },
-   {
     "title": "ISA Approval — Six Bitcoin Mutual Funds",
     "year": 2024,
     "note": "First Bitcoin-focused mutual funds approved for Israeli investors; launched Dec 31, 2024 via Migdal, More, Ayalon, Phoenix, Meitav, and IBI",
@@ -3767,11 +3743,6 @@
     "title": "Capital Market Authority clears Bits of Gold's BILS — first regulated shekel stablecoin, initially at limited scale",
     "date": "Apr 2026",
     "url": "https://cryptobriefing.com/israel-shekel-backed-stablecoin-approval/"
-   },
-   {
-    "title": "ISA approves crypto trading via TASE members — BTC and ETH initially",
-    "date": "2024",
-    "url": "https://practiceguides.chambers.com/practice-guides/blockchain-2025/israel/trends-and-developments"
    },
    {
     "title": "Six Bitcoin mutual funds approved, launched Dec 31 2024",
@@ -4177,11 +4148,6 @@
     "title": "Treasury gazettes VASP Regulations 2026 — licensing regime becomes operational; operators given until Nov 4 to comply",
     "date": "Jul 2026",
     "url": "https://www.spencer-west.com/news/kenyas-virtual-asset-service-providers-regulations-2026-regulatory-framework-now-operational/"
-   },
-   {
-    "title": "Virtual Asset Service Providers Act 2025 takes effect — new licensing regime begins",
-    "date": "Nov 2025",
-    "url": "https://www.centralbank.go.ke/uploads/press_releases/665231223_Public%20Notice%20on%20the%20Virtual%20Assets%20Service%20Providers%20Act%202025.pdf"
    },
    {
     "title": "Kenya Parliament passes VASP Bill — landmark crypto regulation for East Africa",
@@ -5324,12 +5290,6 @@
     "officialUrl": "https://www.bcn.cl/leychile/navegar?idNorma=1187323"
    },
    {
-    "title": "CMF General Rule No. 502 (NCG 502) — Provider Registration",
-    "year": 2023,
-    "note": "Regulates inscription in the Registry of Financial Service Providers; 6-month review covering solvency, governance, cybersecurity, client-asset segregation",
-    "officialUrl": "https://www.cmfchile.cl/portal/principal/613/w3-article-60379.html"
-   },
-   {
     "title": "CMF Circular No. 62 — Updated AML/KYC Rules",
     "year": 2025,
     "note": "Travel Rule for transactions over USD 1,000; enhanced beneficial-owner due diligence; effective Jun 2025",
@@ -5901,12 +5861,6 @@
   "summary": "Landmark Virtual Asset Service Providers Act (Act 1154) signed Dec 2025, legalizing crypto trading. SEC Ghana and Bank of Ghana share oversight. SEC launched regulatory sandbox with 11 firms in Mar 2026. e-Cedi CBDC in pilot phase; estimated $3B annual informal crypto market.",
   "legislation": [
    {
-    "title": "Bank of Ghana Supervisory Directive — Unauthorised Fiat Wallets on Crypto Platforms",
-    "year": 2026,
-    "note": "Directive of 14 Jun 2026 ordering banks, SDIs, EMIs and PSPs to stop funding, operating or settling unauthorised (mainly USD) fiat wallets offered by crypto platforms; cites Payment Systems and Services Act 2019 and Foreign Exchange Act 2006; no grace period",
-    "url": "https://graphiconline.com/business/business-news/bog-orders-financial-institutions-to-cut-ties-with-crypto-platforms-over-fiat-wallet-operations.html"
-   },
-   {
     "title": "Virtual Asset Service Providers Act, 2025 (Act 1154)",
     "year": 2025,
     "note": "Legalizes crypto trading; dual oversight by Bank of Ghana (monetary stability) and SEC (licensing/supervision); mandatory VASP licensing",
@@ -5926,11 +5880,6 @@
    }
   ],
   "news": [
-   {
-    "title": "Bank of Ghana orders financial institutions to cut ties with crypto platforms running unauthorised dollar wallets",
-    "date": "Jun 2026",
-    "url": "https://graphiconline.com/business/business-news/bog-orders-financial-institutions-to-cut-ties-with-crypto-platforms-over-fiat-wallet-operations.html"
-   },
    {
     "title": "Bank of Ghana virtual assets portal — VASP application process and fees promised by end of Q3 2026; no licensees listed yet",
     "date": "2026",
